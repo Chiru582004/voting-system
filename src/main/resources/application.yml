@@ -1,0 +1,26 @@
+spring:
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
+  main:
+    allow-bean-definition-overriding: true
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl:
+        auto: update
+    generate-ddl: true
+    properties:
+      hibernate:
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/voting
+    username: root
+    password: Anjali@123
+  application:
+    name: Voting
+
+logging:
+  level:
+    org.springframework.scheduling: DEBUG
+
